@@ -288,7 +288,7 @@ get_session_info()
 #>  RColorBrewer   1.1-3   2022-04-03 []  RSPM
 #>  rlang          1.3.0   2026-07-05 []  RSPM
 #>  rmarkdown      2.32    2026-09-01 []  RSPM
-#>  S7             0.2.2   2026-04-22 []  RSPM
+#>  S7             1.0.0   2026-11-19 []  RSPM
 #>  scales         1.4.0   2025-04-24 []  RSPM
 #>  sessioninfo    1.2.4   2026-06-04 []  any (@1.2.4)
 #>  tibble         3.3.1   2026-01-11 []  any (@3.3.1)

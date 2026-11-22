@@ -136,7 +136,7 @@ get_session_info()
 #>  ggplot2      * 4.0.4      2026-11-14 []  RSPM
 #>  glue           1.8.1      2026-04-17 []  RSPM
 #>  gtable         0.3.6      2024-10-25 []  RSPM
-#>  helpr        * 0.0.3      2026-11-15 []  Github (stufield/helpr@62da638)
+#>  helpr        * 0.0.3      2026-11-22 []  Github (stufield/helpr@62da638)
 #>  htmltools      0.5.9      2025-12-04 []  RSPM
 #>  igraph         2.3.4      2026-09-30 []  RSPM
 #>  isoband        0.3.0      2025-12-07 []  RSPM
@@ -145,7 +145,7 @@ get_session_info()
 #>  knitr          1.52       2026-09-06 []  any (@1.52)
 #>  labeling       0.4.3      2023-08-29 []  RSPM
 #>  lattice        0.23-1     2026-08-12 []  CRAN (R 4.6.2)
-#>  libml        * 0.0.1.9000 2026-11-15 []  Github (stufield/libml@3266ef2)
+#>  libml        * 0.0.1.9000 2026-11-22 []  Github (stufield/libml@3266ef2)
 #>  lifecycle      1.0.5      2026-01-08 []  RSPM
 #>  magrittr       2.0.5      2026-04-04 []  RSPM
 #>  Matrix         1.7-6      2026-07-25 []  CRAN (R 4.6.2)
@@ -159,7 +159,7 @@ get_session_info()
 #>  Rcpp           1.1.2      2026-07-05 []  RSPM
 #>  rlang          1.3.0      2026-07-05 []  RSPM
 #>  rmarkdown      2.32       2026-09-01 []  RSPM
-#>  S7             0.2.2      2026-04-22 []  RSPM
+#>  S7             1.0.0      2026-11-19 []  RSPM
 #>  scales         1.4.0      2025-04-24 []  RSPM
 #>  sessioninfo    1.2.4      2026-06-04 []  any (@1.2.4)
 #>  survival       3.8-12     2026-09-09 []  CRAN (R 4.6.2)
@@ -168,7 +168,7 @@ get_session_info()
 #>  tidyselect     1.2.1      2024-03-11 []  RSPM
 #>  vctrs          0.7.3      2026-04-11 []  RSPM
 #>  withr        * 3.0.3      2026-06-19 []  RSPM
-#>  wranglr      * 0.0.3      2026-11-15 []  Github (stufield/wranglr@1d8e6e3)
+#>  wranglr      * 0.0.3      2026-11-22 []  Github (stufield/wranglr@1d8e6e3)
 #>  xfun           0.62       2026-10-16 []  RSPM
 #>  yaml           2.3.12     2025-12-10 []  RSPM
 #> 
