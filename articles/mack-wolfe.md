@@ -103,7 +103,7 @@ get_session_info()
 #>  ggplot2        4.0.4      2026-11-14 []  RSPM
 #>  glue           1.8.1      2026-04-17 []  RSPM
 #>  gtable         0.3.6      2024-10-25 []  RSPM
-#>  helpr        * 0.0.3      2026-11-22 []  Github (stufield/helpr@62da638)
+#>  helpr        * 0.0.3      2026-11-29 []  Github (stufield/helpr@62da638)
 #>  htmltools      0.5.9      2025-12-04 []  RSPM
 #>  igraph         2.3.4      2026-09-30 []  RSPM
 #>  jsonlite       2.0.0      2025-03-27 []  RSPM
@@ -111,7 +111,7 @@ get_session_info()
 #>  knitr          1.52       2026-09-06 []  any (@1.52)
 #>  labeling       0.4.3      2023-08-29 []  RSPM
 #>  lattice        0.23-1     2026-08-12 []  CRAN (R 4.6.2)
-#>  libml        * 0.0.1.9000 2026-11-22 []  Github (stufield/libml@3266ef2)
+#>  libml        * 0.0.1.9000 2026-11-29 []  Github (stufield/libml@3266ef2)
 #>  lifecycle      1.0.5      2026-01-08 []  RSPM
 #>  magrittr       2.0.5      2026-04-04 []  RSPM
 #>  Matrix         1.7-6      2026-07-25 []  CRAN (R 4.6.2)
@@ -130,14 +130,14 @@ get_session_info()
 #>  scales         1.4.0      2025-04-24 []  RSPM
 #>  sessioninfo    1.2.4      2026-06-04 []  any (@1.2.4)
 #>  SomaDataIO     6.6.1      2026-05-15 []  RSPM
-#>  SomaPlotr    * 0.0.1      2026-11-22 []  Github (stufield/SomaPlotr@246a626)
+#>  SomaPlotr    * 0.0.1      2026-11-29 []  Github (stufield/SomaPlotr@246a626)
 #>  survival       3.8-12     2026-09-09 []  CRAN (R 4.6.2)
 #>  tibble         3.3.1      2026-01-11 []  any (@3.3.1)
 #>  tidyr          1.3.2      2025-12-19 []  any (@1.3.2)
 #>  tidyselect     1.2.1      2024-03-11 []  RSPM
 #>  vctrs          0.7.3      2026-04-11 []  RSPM
 #>  withr          3.0.3      2026-06-19 []  RSPM
-#>  wranglr      * 0.0.3      2026-11-22 []  Github (stufield/wranglr@1d8e6e3)
+#>  wranglr      * 0.0.3      2026-11-29 []  Github (stufield/wranglr@1d8e6e3)
 #>  xfun           0.62       2026-10-16 []  RSPM
 #>  yaml           2.3.12     2025-12-10 []  RSPM
 #> 
