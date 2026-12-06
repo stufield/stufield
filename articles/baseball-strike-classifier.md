@@ -284,7 +284,7 @@ get_session_info()
 #>  fastmap        1.2.0      2024-05-15 []  RSPM
 #>  gbm            2.3.1      2026-07-09 []  RSPM
 #>  generics       0.1.4      2025-05-09 []  RSPM
-#>  ggplot2      * 4.0.4      2026-11-14 []  RSPM
+#>  ggplot2      * 4.0.5      2026-12-03 []  RSPM
 #>  glue           1.8.1      2026-04-17 []  RSPM
 #>  gtable         0.3.6      2024-10-25 []  RSPM
 #>  helpr        * 0.0.3      2026-11-29 []  Github (stufield/helpr@62da638)
@@ -309,7 +309,7 @@ get_session_info()
 #>  Rcpp           1.1.2      2026-07-05 []  RSPM
 #>  rlang          1.3.0      2026-07-05 []  RSPM
 #>  rmarkdown      2.32       2026-09-01 []  RSPM
-#>  S7             1.0.0      2026-11-19 []  RSPM
+#>  S7             1.0.1      2026-12-04 []  RSPM
 #>  scales         1.4.0      2025-04-24 []  RSPM
 #>  sessioninfo    1.2.4      2026-06-04 []  any (@1.2.4)
 #>  survival       3.8-12     2026-09-09 []  CRAN (R 4.6.2)
@@ -320,7 +320,7 @@ get_session_info()
 #>  vctrs          0.7.3      2026-04-11 []  RSPM
 #>  withr        * 3.0.3      2026-06-19 []  RSPM
 #>  wranglr      * 0.0.3      2026-11-29 []  Github (stufield/wranglr@1d8e6e3)
-#>  xfun           0.62       2026-10-16 []  RSPM
+#>  xfun           0.63       2026-11-30 []  RSPM
 #>  yaml           2.3.12     2025-12-10 []  RSPM
 #> 
 #>  * ── Packages attached to the search path.

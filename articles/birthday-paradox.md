@@ -164,7 +164,7 @@ get_session_info()
 #>  farver         2.1.2   2024-05-13 []  RSPM
 #>  fastmap        1.2.0   2024-05-15 []  RSPM
 #>  generics       0.1.4   2025-05-09 []  RSPM
-#>  ggplot2      * 4.0.4   2026-11-14 []  RSPM
+#>  ggplot2      * 4.0.5   2026-12-03 []  RSPM
 #>  glue           1.8.1   2026-04-17 []  RSPM
 #>  gtable         0.3.6   2024-10-25 []  RSPM
 #>  htmltools      0.5.9   2025-12-04 []  RSPM
@@ -180,14 +180,14 @@ get_session_info()
 #>  RColorBrewer   1.1-3   2022-04-03 []  RSPM
 #>  rlang          1.3.0   2026-07-05 []  RSPM
 #>  rmarkdown      2.32    2026-09-01 []  RSPM
-#>  S7             1.0.0   2026-11-19 []  RSPM
+#>  S7             1.0.1   2026-12-04 []  RSPM
 #>  scales         1.4.0   2025-04-24 []  RSPM
 #>  sessioninfo    1.2.4   2026-06-04 []  any (@1.2.4)
 #>  tibble         3.3.1   2026-01-11 []  any (@3.3.1)
 #>  tidyselect     1.2.1   2024-03-11 []  RSPM
 #>  vctrs          0.7.3   2026-04-11 []  RSPM
 #>  withr          3.0.3   2026-06-19 []  RSPM
-#>  xfun           0.62    2026-10-16 []  RSPM
+#>  xfun           0.63    2026-11-30 []  RSPM
 #>  yaml           2.3.12  2025-12-10 []  RSPM
 #> 
 #>  * ── Packages attached to the search path.
