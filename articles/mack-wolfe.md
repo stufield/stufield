@@ -135,7 +135,7 @@ get_session_info()
 #>  tibble         3.3.1      2026-01-11 []  any (@3.3.1)
 #>  tidyr          1.3.2      2025-12-19 []  any (@1.3.2)
 #>  tidyselect     1.2.1      2024-03-11 []  RSPM
-#>  vctrs          0.7.3      2026-04-11 []  RSPM
+#>  vctrs          0.7.4      2026-12-10 []  RSPM
 #>  withr          3.0.3      2026-06-19 []  RSPM
 #>  wranglr      * 0.0.3      2026-11-29 []  Github (stufield/wranglr@1d8e6e3)
 #>  xfun           0.63       2026-11-30 []  RSPM
