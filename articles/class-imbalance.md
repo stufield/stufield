@@ -189,7 +189,7 @@ get_session_info()
 #>  utf8           1.2.6   2025-06-08 []  RSPM
 #>  vctrs          0.7.4   2026-12-10 []  RSPM
 #>  withr        * 3.0.3   2026-06-19 []  RSPM
-#>  xfun           0.63    2026-11-30 []  RSPM
+#>  xfun           0.64    2026-12-17 []  RSPM
 #>  yaml           2.3.12  2025-12-10 []  RSPM
 #> 
 #>  * ── Packages attached to the search path.

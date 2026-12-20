@@ -109,7 +109,7 @@ get_session_info()
 #>  tibble        3.3.1   2026-01-11 []  any (@3.3.1)
 #>  tidyselect    1.2.1   2024-03-11 []  RSPM
 #>  vctrs         0.7.4   2026-12-10 []  RSPM
-#>  xfun          0.63    2026-11-30 []  RSPM
+#>  xfun          0.64    2026-12-17 []  RSPM
 #>  yaml          2.3.12  2025-12-10 []  RSPM
 #> 
 #> 
