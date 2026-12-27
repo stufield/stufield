@@ -293,7 +293,7 @@ summary(fit1)
 > Random effects:
 >  Formula: ~1 | pid
 >         (Intercept) Residual
-> StdDev:  0.03568671 244.4632
+> StdDev:  0.03568677 244.4632
 > 
 > Fixed effects:  yij ~ time 
 >                Value Std.Error  DF  t-value p-value
@@ -588,7 +588,7 @@ get_session_info()
 >  evaluate       1.0.5      2025-08-27 []  RSPM
 >  farver         2.1.2      2024-05-13 []  RSPM
 >  fastmap        1.2.0      2024-05-15 []  RSPM
->  gbm            2.3.1      2026-07-09 []  RSPM
+>  gbm            2.3.2      2026-12-23 []  RSPM
 >  generics       0.1.4      2025-05-09 []  RSPM
 >  ggplot2      * 4.0.5      2026-12-03 []  RSPM
 >  glue           1.8.1      2026-04-17 []  RSPM
@@ -596,9 +596,9 @@ get_session_info()
 >  helpr        * 0.0.4.9000 2026-12-20 []  Github (stufield/helpr@c3b9011)
 >  htmltools      0.5.9      2025-12-04 []  RSPM
 >  igraph         2.3.4      2026-09-30 []  RSPM
->  jsonlite       2.0.0      2025-03-27 []  RSPM
+>  jsonlite       2.1.0      2026-12-22 []  RSPM
 >  kknn           1.4.1      2025-05-19 []  any (@1.4.1)
->  knitr          1.52       2026-09-06 []  any (@1.52)
+>  knitr          1.53       2026-12-23 []  any (@1.53)
 >  labeling       0.4.3      2023-08-29 []  RSPM
 >  lattice        0.23-1     2026-08-12 []  CRAN (R 4.6.2)
 >  libml          0.1.0.9000 2026-12-20 []  Github (stufield/libml@7bf9537)
@@ -617,7 +617,7 @@ get_session_info()
 >  RColorBrewer   1.1-3      2022-04-03 []  RSPM
 >  Rcpp           1.1.2      2026-07-05 []  RSPM
 >  rlang          1.3.0      2026-07-05 []  RSPM
->  rmarkdown      2.32       2026-09-01 []  RSPM
+>  rmarkdown      2.33       2026-12-22 []  RSPM
 >  S7             1.0.1      2026-12-04 []  RSPM
 >  scales         1.4.0      2025-04-24 []  RSPM
 >  sessioninfo    1.2.4      2026-06-04 []  any (@1.2.4)
@@ -645,7 +645,7 @@ get_session_info()
 >  ctype    C.UTF-8
 >  tz       UTC
 >  pandoc   3.1.3 @ /usr/bin/ (via rmarkdown)
->  quarto   1.11.9 @ /usr/local/bin/quarto
+>  quarto   1.11.10 @ /usr/local/bin/quarto
 ```
 
 </details>

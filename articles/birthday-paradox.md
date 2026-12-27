@@ -168,8 +168,8 @@ get_session_info()
 #>  glue           1.8.1   2026-04-17 []  RSPM
 #>  gtable         0.3.6   2024-10-25 []  RSPM
 #>  htmltools      0.5.9   2025-12-04 []  RSPM
-#>  jsonlite       2.0.0   2025-03-27 []  RSPM
-#>  knitr          1.52    2026-09-06 []  any (@1.52)
+#>  jsonlite       2.1.0   2026-12-22 []  RSPM
+#>  knitr          1.53    2026-12-23 []  any (@1.53)
 #>  labeling       0.4.3   2023-08-29 []  RSPM
 #>  lifecycle      1.0.5   2026-01-08 []  RSPM
 #>  magrittr       2.0.5   2026-04-04 []  RSPM
@@ -179,7 +179,7 @@ get_session_info()
 #>  R6             2.6.1   2025-02-15 []  RSPM
 #>  RColorBrewer   1.1-3   2022-04-03 []  RSPM
 #>  rlang          1.3.0   2026-07-05 []  RSPM
-#>  rmarkdown      2.32    2026-09-01 []  RSPM
+#>  rmarkdown      2.33    2026-12-22 []  RSPM
 #>  S7             1.0.1   2026-12-04 []  RSPM
 #>  scales         1.4.0   2025-04-24 []  RSPM
 #>  sessioninfo    1.2.4   2026-06-04 []  any (@1.2.4)
@@ -203,7 +203,7 @@ get_session_info()
 #>  ctype    C.UTF-8
 #>  tz       UTC
 #>  pandoc   3.1.3 @ /usr/bin/ (via rmarkdown)
-#>  quarto   1.11.9 @ /usr/local/bin/quarto
+#>  quarto   1.11.10 @ /usr/local/bin/quarto
 ```
 
 </details>

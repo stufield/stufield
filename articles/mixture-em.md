@@ -148,8 +148,8 @@ get_session_info()
 #>  glue          1.8.1      2026-04-17 []  RSPM
 #>  helpr       * 0.0.4.9000 2026-12-20 []  Github (stufield/helpr@c3b9011)
 #>  htmltools     0.5.9      2025-12-04 []  RSPM
-#>  jsonlite      2.0.0      2025-03-27 []  RSPM
-#>  knitr         1.52       2026-09-06 []  any (@1.52)
+#>  jsonlite      2.1.0      2026-12-22 []  RSPM
+#>  knitr         1.53       2026-12-23 []  any (@1.53)
 #>  lifecycle     1.0.5      2026-01-08 []  RSPM
 #>  magrittr      2.0.5      2026-04-04 []  RSPM
 #>  otel          0.3.0      2026-11-07 []  RSPM
@@ -157,7 +157,7 @@ get_session_info()
 #>  pkgconfig     2.0.3      2019-09-22 []  RSPM
 #>  R6            2.6.1      2025-02-15 []  RSPM
 #>  rlang         1.3.0      2026-07-05 []  RSPM
-#>  rmarkdown     2.32       2026-09-01 []  RSPM
+#>  rmarkdown     2.33       2026-12-22 []  RSPM
 #>  sessioninfo   1.2.4      2026-06-04 []  any (@1.2.4)
 #>  tibble        3.3.1      2026-01-11 []  any (@3.3.1)
 #>  tidyselect    1.2.1      2024-03-11 []  RSPM
@@ -179,7 +179,7 @@ get_session_info()
 #>  ctype    C.UTF-8
 #>  tz       UTC
 #>  pandoc   3.1.3 @ /usr/bin/ (via rmarkdown)
-#>  quarto   1.11.9 @ /usr/local/bin/quarto
+#>  quarto   1.11.10 @ /usr/local/bin/quarto
 ```
 
 </details>
